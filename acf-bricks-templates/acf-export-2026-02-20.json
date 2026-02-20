@@ -1,0 +1,319 @@
+[
+    {
+        "key": "group_671cd9547baa2",
+        "title": "Job Felder",
+        "fields": [
+            {
+                "key": "field_671cd9548b9a8",
+                "label": "Job ID",
+                "name": "recruitee_job_id",
+                "aria-label": "",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "",
+                "maxlength": "",
+                "allow_in_bindings": 0,
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "post_type",
+                    "operator": "==",
+                    "value": "job"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "side",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": "",
+        "active": true,
+        "description": "",
+        "show_in_rest": 0,
+        "display_title": ""
+    },
+    {
+        "key": "group_672b7383a61ce",
+        "title": "Job Fields Content",
+        "fields": [
+            {
+                "key": "field_672b73a60fb89",
+                "label": "Job City",
+                "name": "job_city",
+                "aria-label": "",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "",
+                "maxlength": "",
+                "allow_in_bindings": 0,
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_672b73ad0fb8a",
+                "label": "Job State",
+                "name": "job_state",
+                "aria-label": "",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "",
+                "maxlength": "",
+                "allow_in_bindings": 0,
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_672b73c10fb8c",
+                "label": "Remote Position",
+                "name": "job_is_remote",
+                "aria-label": "",
+                "type": "true_false",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "message": "",
+                "default_value": 0,
+                "allow_in_bindings": 0,
+                "ui": 0,
+                "ui_on_text": "",
+                "ui_off_text": ""
+            },
+            {
+                "key": "field_675808ceb6fea",
+                "label": "Anforderungen",
+                "name": "anforderungen",
+                "aria-label": "",
+                "type": "wysiwyg",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "",
+                "allow_in_bindings": 0,
+                "tabs": "all",
+                "toolbar": "full",
+                "media_upload": 1,
+                "delay": 0
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "post_type",
+                    "operator": "==",
+                    "value": "job"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": "",
+        "active": true,
+        "description": "",
+        "show_in_rest": 0,
+        "display_title": ""
+    },
+    {
+        "key": "taxonomy_6716007bc7dbc",
+        "title": "Position",
+        "menu_order": 0,
+        "active": true,
+        "taxonomy": "position",
+        "object_type": [
+            "job"
+        ],
+        "advanced_configuration": 1,
+        "import_source": "",
+        "import_date": "",
+        "labels": {
+            "name": "Position",
+            "singular_name": "Position",
+            "menu_name": "Position",
+            "all_items": "Alle Position",
+            "edit_item": "Position bearbeiten",
+            "view_item": "Position anzeigen",
+            "update_item": "Position aktualisieren",
+            "add_new_item": "Neu hinzufügen: Position",
+            "new_item_name": "Neuer Position-Name",
+            "search_items": "Position suchen",
+            "popular_items": "Beliebte Position",
+            "separate_items_with_commas": "Trenne position durch Kommas",
+            "add_or_remove_items": "position hinzufügen oder entfernen",
+            "choose_from_most_used": "Wähle aus den meistgenutzten position",
+            "most_used": "",
+            "not_found": "position konnten nicht gefunden werden",
+            "no_terms": "Keine position-Taxonomien",
+            "name_field_description": "",
+            "slug_field_description": "",
+            "desc_field_description": "",
+            "items_list_navigation": "Position-Listen-Navigation",
+            "items_list": "Position-Liste",
+            "back_to_items": "← Zu position gehen",
+            "item_link": "Position-Link",
+            "item_link_description": "Ein Link zu einer Taxonomie position"
+        },
+        "description": "",
+        "capabilities": {
+            "manage_terms": "manage_categories",
+            "edit_terms": "manage_categories",
+            "delete_terms": "manage_categories",
+            "assign_terms": "edit_posts"
+        },
+        "public": 1,
+        "publicly_queryable": 1,
+        "hierarchical": 0,
+        "show_ui": 1,
+        "show_in_menu": 1,
+        "show_in_nav_menus": 1,
+        "show_in_rest": 1,
+        "rest_base": "",
+        "rest_namespace": "wp\/v2",
+        "rest_controller_class": "WP_REST_Terms_Controller",
+        "show_tagcloud": 1,
+        "show_in_quick_edit": 1,
+        "show_admin_column": 0,
+        "rewrite": {
+            "permalink_rewrite": "taxonomy_key",
+            "with_front": "1",
+            "rewrite_hierarchical": "0"
+        },
+        "query_var": "post_type_key",
+        "query_var_name": "",
+        "default_term": {
+            "default_term_enabled": "0"
+        },
+        "sort": 0,
+        "meta_box": "default",
+        "meta_box_cb": "",
+        "meta_box_sanitize_cb": ""
+    },
+    {
+        "key": "post_type_67160029e116d",
+        "title": "Jobs",
+        "menu_order": 0,
+        "active": true,
+        "post_type": "job",
+        "advanced_configuration": true,
+        "import_source": "",
+        "import_date": "",
+        "labels": {
+            "name": "Jobs",
+            "singular_name": "job",
+            "menu_name": "Jobs",
+            "all_items": "Alle Jobs",
+            "edit_item": "job bearbeiten",
+            "view_item": "job anzeigen",
+            "view_items": "Jobs anzeigen",
+            "add_new_item": "Neu hinzufügen: job",
+            "add_new": "Neu hinzufügen: job",
+            "new_item": "Neuer Inhaltstyp job",
+            "parent_item_colon": "job, übergeordnet:",
+            "search_items": "Jobs suchen",
+            "not_found": "jobs konnten nicht gefunden werden",
+            "not_found_in_trash": "jobs konnten nicht im Papierkorb gefunden werden",
+            "archives": "job-Archive",
+            "attributes": "job-Attribute",
+            "featured_image": "",
+            "set_featured_image": "",
+            "remove_featured_image": "",
+            "use_featured_image": "",
+            "insert_into_item": "In job einfügen",
+            "uploaded_to_this_item": "Zu diesem job hochgeladen",
+            "filter_items_list": "jobs-Liste filtern",
+            "filter_by_date": "jobs nach Datum filtern",
+            "items_list_navigation": "Jobs-Listen-Navigation",
+            "items_list": "Jobs-Liste",
+            "item_published": "job wurde veröffentlicht.",
+            "item_published_privately": "job wurde privat veröffentlicht.",
+            "item_reverted_to_draft": "job wurde auf Entwurf zurückgesetzt.",
+            "item_scheduled": "job wurde geplant.",
+            "item_updated": "job wurde aktualisiert.",
+            "item_link": "job-Link",
+            "item_link_description": "Ein Link zu einem Inhaltstyp job"
+        },
+        "description": "",
+        "public": true,
+        "hierarchical": false,
+        "exclude_from_search": false,
+        "publicly_queryable": true,
+        "show_ui": true,
+        "show_in_menu": true,
+        "admin_menu_parent": "",
+        "show_in_admin_bar": true,
+        "show_in_nav_menus": true,
+        "show_in_rest": true,
+        "rest_base": "",
+        "rest_namespace": "wp\/v2",
+        "rest_controller_class": "WP_REST_Posts_Controller",
+        "menu_position": "",
+        "menu_icon": {
+            "type": "dashicons",
+            "value": "dashicons-admin-post"
+        },
+        "rename_capabilities": false,
+        "singular_capability_name": "post",
+        "plural_capability_name": "posts",
+        "supports": [
+            "title",
+            "editor",
+            "thumbnail",
+            "custom-fields"
+        ],
+        "taxonomies": "",
+        "has_archive": false,
+        "has_archive_slug": "",
+        "rewrite": {
+            "permalink_rewrite": "post_type_key",
+            "with_front": "1",
+            "feeds": "0",
+            "pages": "1"
+        },
+        "query_var": "post_type_key",
+        "query_var_name": "",
+        "can_export": true,
+        "delete_with_user": false,
+        "register_meta_box_cb": "",
+        "enter_title_here": ""
+    }
+]
