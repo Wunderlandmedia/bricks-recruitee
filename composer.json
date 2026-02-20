@@ -1,0 +1,21 @@
+{
+    "name": "wunderlandmedia/bricks-recruitee",
+    "description": "Integrates with Recruitee's API to create a job board website using Bricks Builder",
+    "type": "wordpress-plugin",
+    "version": "1.0.0",
+    "license": "MIT",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "BricksRecruitee\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Wunderlandmedia",
+            "homepage": "https://github.com/Wunderlandmedia"
+        }
+    ]
+}
