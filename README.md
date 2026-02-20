@@ -2,6 +2,12 @@
 
 A WordPress plugin that integrates [Recruitee](https://recruitee.com/) ATS with [Bricks Builder](https://bricksbuilder.io/) to create a fully functional job board.
 
+## Screenshots
+
+| Settings Page | Action Logs |
+|---|---|
+| ![Settings](public/screenshot-1.png) | ![Action Logs](public/screenshot-2.png) |
+
 ## Features
 
 - Syncs job postings from Recruitee into WordPress as a custom `job` post type
@@ -38,6 +44,21 @@ A WordPress plugin that integrates [Recruitee](https://recruitee.com/) ATS with 
    - Map your form field IDs for CV upload, cover letter, name, email, phone, and extra files
    - Set the success redirect URL
 4. Optionally enable **Cron Job** for automatic synchronization
+
+## Included Templates
+
+The `acf-bricks-templates/` folder contains ready-to-import files to get you started quickly:
+
+- **`acf-export-2026-02-20.json`** — ACF export including:
+  - `job` custom post type
+  - `position` custom taxonomy
+  - Custom fields: Job ID, Job City, Job State, Remote Position, Anforderungen (Requirements)
+- **`template-job-2026-02-20.json`** — Bricks Builder single template for the job detail page, featuring a hero section with title/location/position, post content, and an application form
+
+### Importing
+
+1. **ACF fields & post types:** Go to **ACF > Tools > Import**, select `acf-export-2026-02-20.json`, and import.
+2. **Bricks template:** Go to **Bricks > Templates**, click **Import**, and upload `template-job-2026-02-20.json`. Then assign it as the single template for the `job` post type under **Bricks > Settings > Templates**.
 
 ## How It Works
 
